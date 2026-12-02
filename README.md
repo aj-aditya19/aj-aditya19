@@ -130,12 +130,13 @@ Local-first Flutter productivity app with AES-256 encryption.
 <td width="50%" valign="top">
 
 ### [DeepWork — Chrome Extension](https://github.com/aj-aditya19/deepwork)
-Blocks distracting sites on a custom weekly schedule — 100% offline, no server.
+Blocks distracting sites and apps on a custom time, with optional email login.
 - Runs fully inside Chrome via `declarativeNetRequest` (Manifest V3)
-- Custom block list + day/time scheduling, syncs via `chrome.storage.sync`
 - Built to learn Chrome extension architecture from the ground up
+- Android app tracks screen time per-app, auto-categorizes apps, and locks an app if day limit reaches.
+- Email login with password reset; settings sync between phone and Chrome Extension
 
-`JavaScript` `Chrome Extension APIs` `Manifest V3`
+`JavaScript` `Chrome Extension APIs` `Manifest V3` `Firebase` `Flutter`
 
 </td>
 </tr>
@@ -193,7 +194,7 @@ Permission-based real-time location sharing platform with secure friend connecti
 
 **[DeepWork](https://github.com/aj-aditya19/deepwork)**
 <br/>
-`JavaScript` `Chrome APIs`
+`JavaScript` `Chrome APIs` `Flutter`
 
 </td>
 </tr>
